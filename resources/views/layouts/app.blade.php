@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'Zanaka Global Academy')</title>
+    <title>@yield('title', config('app.name'))</title>
     <style>
         * {
             margin: 0;
@@ -105,7 +105,7 @@
         <div class="container">
             <div class="header-content">
                 <a href="{{ route('courses.index') }}" class="logo">
-                    🎓 Zanaka Global Academy
+                    🎓 {{ config('app.name') }}
                 </a>
                 <nav class="nav">
                     <a href="{{ route('courses.index') }}">Courses</a>
@@ -129,7 +129,7 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; {{ date('Y') }} Zanaka Global Academy. All rights reserved.</p>
+            <p>&copy; {{ date('Y') }} {{ config('app.name') }}. All rights reserved.</p>
             <p style="margin-top: 0.5rem; opacity: 0.8;">Empowering students through quality education</p>
         </div>
     </footer>

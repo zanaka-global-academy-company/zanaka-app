@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $course->title . ' - Zanaka Global Academy')
+@section('title', $course->title . ' - ' . config('app.name'))
 
 @push('styles')
 <style>
@@ -171,7 +171,7 @@
     <div class="course-header-content">
         <h1>{{ $course->title }}</h1>
         <div class="course-header-meta">
-            <span>👤 {{ $course->instructor ?? 'Zanaka Academy' }}</span>
+            <span>👤 {{ $course->instructor ?? config('academy.default_instructor') }}</span>
             @if($course->duration_hours > 0)
                 <span>⏱️ {{ $course->duration_hours }} Hours</span>
             @endif

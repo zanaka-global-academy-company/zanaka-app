@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Edit Course - Zanaka Global Academy')
+@section('title', 'Edit Course - ' . config('app.name'))
 
 @push('styles')
 <style>
